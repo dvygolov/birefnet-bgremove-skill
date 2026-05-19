@@ -1,0 +1,3 @@
+display_name: BiRefNet Background Remove
+short_description: Remove image backgrounds locally with BiRefNet.
+default_prompt: Remove the background from this image and save a transparent PNG.

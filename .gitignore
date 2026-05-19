@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.tmp
+*.log
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.bmp
+*.tif
+*.tiff
+birefnet-bgremove/models/
+.DS_Store
+Thumbs.db
